@@ -2,7 +2,7 @@
 
 <p align="center"><em>What you seek is seeking you</em></p>
 
-## Things I've built
+## The Rice
 
 <p align="center">
 <a href="https://github.com/Elmeralex/tooth-faissry-rag-agent/tree/dental-agent"><img src="assets/card-agent.svg" width="400" alt="Dental Clinic Agent: an LLM agent that picks a tool, reads the result and tries again, up to 6 steps"></a>
